@@ -1,0 +1,1001 @@
+employee_id,attendance_date,clock_in_time,clock_out_time,total_hours_worked,overtime_hours,absent,reason_for_absence
+1,2/8/2022,5:48 AM,12:39 AM,18.91,8.71,false,Sick Leave
+2,6/26/2022,11:15 PM,1:56 PM,12.23,0.6,false,Sick Leave
+3,8/2/2022,7:10 PM,4:25 AM,6.78,8.82,false,Family Emergency
+4,11/26/2022,9:08 AM,1:34 AM,17.88,1.62,false,Vacation
+5,2/27/2022,5:57 PM,10:25 AM,11.38,5.75,false,Vacation
+6,2/21/2022,4:13 PM,5:33 PM,8.93,5.23,true,Vacation
+7,11/14/2022,3:14 AM,1:25 AM,19.06,1.49,true,Personal Day
+8,10/11/2022,10:14 AM,1:31 AM,2.22,6.38,false,Vacation
+9,3/28/2022,2:10 AM,10:02 AM,18.46,1.81,true,Personal Day
+10,2/3/2022,2:17 PM,11:57 PM,12.3,5.0,false,Family Emergency
+11,10/4/2022,10:20 PM,3:13 PM,2.29,7.06,true,Personal Day
+12,3/28/2022,5:32 AM,11:22 AM,4.13,0.98,false,Sick Leave
+13,11/26/2022,3:54 PM,7:28 AM,23.94,4.27,true,Family Emergency
+14,8/26/2022,3:48 PM,7:20 AM,18.28,6.33,true,Vacation
+15,7/14/2022,4:54 PM,4:54 AM,13.52,8.63,true,Family Emergency
+16,7/3/2022,11:30 PM,8:31 AM,2.36,4.56,true,Sick Leave
+17,10/31/2022,4:25 PM,4:36 PM,15.67,8.3,true,Sick Leave
+18,1/18/2022,2:01 PM,6:02 AM,8.29,3.44,false,Sick Leave
+19,5/19/2022,1:02 PM,2:18 AM,17.18,5.7,true,Personal Day
+20,10/29/2022,9:53 AM,7:41 AM,15.01,6.8,false,Personal Day
+21,12/8/2022,12:18 PM,12:18 AM,4.7,9.56,true,Personal Day
+22,5/4/2022,2:26 PM,2:10 PM,23.86,8.47,false,Sick Leave
+23,9/25/2022,10:18 AM,6:26 AM,5.92,4.62,false,Family Emergency
+24,3/28/2022,8:18 AM,5:42 AM,5.78,4.06,false,Personal Day
+25,11/18/2022,12:16 PM,3:48 PM,17.8,8.72,false,Personal Day
+26,9/9/2022,5:47 PM,1:59 PM,14.31,1.11,true,Vacation
+27,2/3/2022,11:23 PM,12:37 AM,11.64,5.84,false,Family Emergency
+28,8/12/2022,5:24 AM,6:03 PM,11.95,7.7,false,Sick Leave
+29,1/26/2022,5:11 PM,10:27 AM,4.09,5.44,false,Personal Day
+30,5/10/2022,9:10 PM,12:22 PM,4.19,0.83,true,Sick Leave
+31,7/18/2022,8:54 PM,10:14 AM,0.29,0.29,true,Vacation
+32,9/10/2022,5:54 AM,8:22 AM,20.66,6.14,true,Sick Leave
+33,1/7/2022,12:32 AM,2:11 PM,13.58,8.75,true,Personal Day
+34,5/30/2022,7:05 PM,11:37 AM,21.19,2.69,true,Personal Day
+35,9/20/2022,11:32 PM,6:01 PM,8.6,5.43,false,Family Emergency
+36,4/27/2022,9:15 AM,4:19 AM,15.48,7.24,false,Family Emergency
+37,4/18/2022,11:17 PM,4:30 PM,9.59,0.54,false,Sick Leave
+38,9/18/2022,11:03 PM,9:51 AM,6.57,2.55,false,Vacation
+39,4/28/2022,6:35 PM,10:15 AM,16.55,3.88,false,Sick Leave
+40,4/6/2022,8:43 AM,4:57 AM,7.77,4.56,false,Personal Day
+41,7/30/2022,7:59 PM,12:01 AM,16.55,9.28,false,Family Emergency
+42,2/5/2022,8:25 PM,12:47 PM,23.74,2.11,true,Sick Leave
+43,4/23/2022,11:33 AM,10:36 PM,10.58,7.72,true,Vacation
+44,1/4/2022,11:00 PM,2:14 AM,15.43,5.51,false,Sick Leave
+45,11/4/2022,2:33 AM,6:07 PM,17.13,3.64,false,Family Emergency
+46,10/15/2022,8:12 AM,7:24 PM,6.16,1.52,true,Personal Day
+47,6/22/2022,4:52 PM,9:21 PM,4.44,3.36,true,Vacation
+48,10/20/2022,10:53 AM,7:45 AM,3.82,5.47,true,Family Emergency
+49,7/18/2022,11:39 AM,11:23 AM,23.83,0.44,true,Sick Leave
+50,11/30/2022,2:14 AM,2:15 PM,6.63,3.18,true,Personal Day
+51,5/11/2022,2:01 AM,10:11 AM,2.2,2.16,true,Personal Day
+52,4/3/2022,3:19 PM,5:41 PM,15.65,9.77,false,Vacation
+53,2/13/2022,4:17 AM,4:07 AM,10.58,4.98,false,Vacation
+54,12/7/2022,12:06 AM,3:14 AM,16.81,2.78,false,Vacation
+55,6/30/2022,4:17 PM,4:33 PM,16.52,4.01,false,Personal Day
+56,10/20/2022,9:35 PM,7:04 PM,3.0,3.89,true,Vacation
+57,12/1/2022,12:47 PM,11:37 AM,8.3,8.17,true,Sick Leave
+58,5/6/2022,8:11 PM,11:22 AM,20.65,0.59,false,Sick Leave
+59,4/21/2022,3:07 PM,9:25 AM,8.74,0.09,true,Sick Leave
+60,4/12/2022,1:22 AM,5:42 AM,7.02,6.28,true,Personal Day
+61,10/29/2022,4:35 AM,10:57 AM,21.83,0.32,false,Sick Leave
+62,2/3/2022,12:05 PM,5:21 PM,17.37,3.68,true,Vacation
+63,8/19/2022,2:18 AM,6:41 PM,7.65,0.74,true,Sick Leave
+64,6/1/2022,3:56 PM,5:19 PM,3.73,1.09,true,Family Emergency
+65,8/17/2022,11:05 AM,5:28 AM,18.03,6.12,true,Family Emergency
+66,6/22/2022,8:23 AM,1:01 AM,14.23,2.85,false,Family Emergency
+67,5/7/2022,12:59 PM,5:41 AM,15.43,1.92,true,Personal Day
+68,11/11/2022,10:38 PM,12:08 PM,10.86,9.59,false,Vacation
+69,1/19/2022,12:22 AM,4:20 AM,7.57,9.07,true,Sick Leave
+70,9/21/2022,7:37 PM,6:26 PM,1.59,8.91,true,Family Emergency
+71,4/24/2022,5:32 PM,6:34 PM,16.22,7.43,false,Vacation
+72,6/11/2022,9:30 PM,3:17 AM,8.13,0.81,true,Family Emergency
+73,4/14/2022,7:41 AM,9:10 PM,11.29,8.85,true,Vacation
+74,8/21/2022,10:43 AM,2:51 PM,22.24,6.01,true,Personal Day
+75,3/5/2022,2:44 AM,12:41 AM,9.32,2.79,false,Family Emergency
+76,9/23/2022,5:52 AM,10:19 AM,19.42,2.89,false,Vacation
+77,9/27/2022,3:22 PM,12:37 AM,7.39,8.46,true,Sick Leave
+78,1/25/2022,4:18 PM,5:14 AM,19.58,9.54,false,Vacation
+79,4/15/2022,1:08 PM,8:20 AM,12.84,5.63,true,Family Emergency
+80,8/12/2022,2:03 AM,5:28 PM,21.7,8.17,false,Family Emergency
+81,9/11/2022,4:52 PM,8:59 AM,20.53,6.46,true,Personal Day
+82,4/1/2022,4:59 PM,9:24 AM,1.18,2.91,false,Family Emergency
+83,4/22/2022,11:09 PM,5:44 PM,18.8,4.04,true,Personal Day
+84,4/8/2022,1:43 AM,3:31 AM,22.35,4.13,false,Personal Day
+85,6/9/2022,10:31 AM,11:22 PM,16.29,4.92,false,Vacation
+86,6/22/2022,3:07 AM,2:02 PM,12.34,0.5,true,Family Emergency
+87,11/18/2022,11:43 AM,4:12 PM,5.07,1.91,true,Vacation
+88,10/16/2022,3:09 AM,8:07 PM,5.89,3.42,false,Vacation
+89,9/25/2022,8:37 AM,1:44 AM,19.08,1.2,true,Personal Day
+90,6/28/2022,7:59 AM,12:01 PM,4.32,6.3,false,Family Emergency
+91,3/15/2022,1:35 AM,2:55 AM,18.71,3.42,true,Vacation
+92,7/25/2022,9:47 PM,8:43 AM,22.17,5.17,false,Family Emergency
+93,11/10/2022,4:56 PM,7:25 AM,19.36,1.41,false,Personal Day
+94,1/10/2022,7:17 PM,1:57 AM,23.1,5.14,false,Personal Day
+95,6/16/2022,8:23 AM,10:05 PM,14.96,6.82,false,Family Emergency
+96,4/26/2022,4:46 AM,3:33 PM,13.12,7.12,true,Personal Day
+97,5/22/2022,1:45 AM,8:16 PM,12.34,2.54,false,Sick Leave
+98,8/12/2022,2:12 PM,5:47 AM,9.52,7.96,false,Family Emergency
+99,4/10/2022,12:14 AM,11:34 PM,20.36,4.83,true,Vacation
+100,4/13/2022,5:21 AM,4:46 AM,3.53,0.09,true,Sick Leave
+101,5/1/2022,12:41 AM,11:02 AM,9.55,5.74,true,Personal Day
+102,6/23/2022,6:05 PM,6:21 PM,7.8,2.38,true,Vacation
+103,4/21/2022,10:08 AM,9:41 AM,16.3,4.37,true,Personal Day
+104,12/16/2022,2:13 AM,10:01 AM,22.78,6.11,true,Personal Day
+105,8/4/2022,11:14 AM,3:57 PM,5.44,6.17,false,Personal Day
+106,3/2/2022,9:18 PM,10:49 PM,21.72,7.17,true,Family Emergency
+107,10/10/2022,5:39 AM,1:15 PM,8.79,9.78,true,Sick Leave
+108,12/10/2022,8:03 AM,9:15 AM,2.86,8.84,true,Personal Day
+109,8/2/2022,8:06 PM,12:52 PM,14.84,4.17,true,Personal Day
+110,11/26/2022,12:32 PM,9:09 AM,9.89,7.89,true,Personal Day
+111,1/27/2022,9:00 AM,12:47 PM,7.0,0.75,true,Personal Day
+112,4/15/2022,8:19 AM,7:36 AM,2.15,7.01,false,Sick Leave
+113,4/8/2022,11:35 AM,9:28 AM,18.35,8.0,true,Vacation
+114,1/11/2022,3:44 AM,6:50 PM,12.0,1.35,true,Vacation
+115,5/15/2022,4:25 PM,11:11 AM,5.91,9.95,false,Sick Leave
+116,2/19/2022,4:16 PM,9:09 AM,4.26,5.47,false,Personal Day
+117,8/16/2022,7:02 PM,9:40 PM,10.62,8.14,false,Sick Leave
+118,10/3/2022,2:09 PM,3:32 AM,0.67,3.31,false,Vacation
+119,10/11/2022,8:02 PM,8:54 PM,1.28,0.37,false,Sick Leave
+120,10/23/2022,10:38 AM,12:46 AM,4.8,2.11,false,Personal Day
+121,2/22/2022,1:43 AM,6:06 AM,7.57,1.06,true,Sick Leave
+122,11/30/2022,12:47 AM,9:14 AM,21.01,8.0,false,Vacation
+123,4/30/2022,8:11 PM,4:53 AM,14.1,0.67,true,Sick Leave
+124,4/13/2022,9:53 AM,3:05 PM,13.34,5.31,false,Personal Day
+125,6/21/2022,5:52 AM,7:17 AM,0.79,7.09,true,Personal Day
+126,7/2/2022,3:41 AM,4:14 PM,10.02,5.56,false,Sick Leave
+127,7/19/2022,5:34 PM,7:40 AM,14.31,7.34,false,Vacation
+128,10/24/2022,10:16 PM,10:43 AM,14.72,5.64,false,Vacation
+129,11/15/2022,7:51 AM,9:17 PM,4.34,7.9,true,Family Emergency
+130,10/30/2022,5:59 AM,6:50 AM,13.96,2.8,true,Family Emergency
+131,12/7/2022,10:48 PM,10:19 PM,15.24,9.69,true,Vacation
+132,11/4/2022,4:06 AM,11:12 PM,4.38,0.14,true,Personal Day
+133,10/24/2022,9:14 AM,3:07 PM,0.59,3.53,true,Personal Day
+134,7/10/2022,4:32 AM,9:35 AM,1.02,1.89,true,Vacation
+135,2/22/2022,3:48 PM,5:05 PM,17.68,8.39,false,Personal Day
+136,7/5/2022,7:19 AM,4:53 PM,0.42,5.88,false,Sick Leave
+137,3/26/2022,10:08 AM,8:28 PM,17.65,6.59,false,Personal Day
+138,9/1/2022,7:52 PM,2:35 AM,21.59,2.34,true,Sick Leave
+139,12/29/2022,5:36 PM,2:49 PM,1.07,9.27,true,Sick Leave
+140,8/29/2022,7:46 AM,8:04 AM,11.27,8.91,false,Family Emergency
+141,6/5/2022,8:24 AM,9:20 AM,16.98,4.31,false,Family Emergency
+142,10/13/2022,4:57 AM,3:06 PM,14.14,1.76,false,Vacation
+143,10/6/2022,11:20 PM,2:20 PM,2.09,1.33,true,Personal Day
+144,10/27/2022,10:52 AM,5:42 AM,11.44,6.15,true,Vacation
+145,5/23/2022,1:45 AM,8:34 PM,15.9,3.7,true,Personal Day
+146,6/22/2022,10:47 AM,8:57 AM,2.64,4.33,true,Family Emergency
+147,11/27/2022,3:39 PM,8:16 AM,22.35,0.81,true,Vacation
+148,7/21/2022,11:30 PM,10:51 AM,21.04,8.35,false,Family Emergency
+149,10/31/2022,9:45 AM,9:47 PM,12.95,9.81,false,Family Emergency
+150,1/31/2022,5:54 AM,1:34 PM,1.78,4.17,false,Personal Day
+151,3/25/2022,12:47 PM,12:16 AM,10.51,7.78,false,Family Emergency
+152,3/10/2022,5:32 PM,6:40 PM,12.49,3.49,true,Family Emergency
+153,12/6/2022,10:59 PM,5:49 PM,17.82,0.6,false,Vacation
+154,3/2/2022,2:34 PM,12:01 AM,19.84,5.0,false,Sick Leave
+155,6/10/2022,7:35 AM,1:01 AM,0.28,6.57,false,Family Emergency
+156,8/11/2022,2:34 AM,11:55 AM,20.07,9.48,false,Sick Leave
+157,5/27/2022,4:03 PM,4:38 AM,19.23,4.97,true,Sick Leave
+158,5/14/2022,9:01 PM,8:46 AM,3.25,2.38,false,Sick Leave
+159,8/14/2022,9:01 AM,4:34 AM,23.86,9.75,true,Family Emergency
+160,10/14/2022,11:53 PM,7:04 AM,15.65,6.21,true,Sick Leave
+161,6/29/2022,10:17 AM,5:35 PM,21.4,6.45,true,Personal Day
+162,9/5/2022,2:54 AM,10:38 PM,7.26,4.76,true,Vacation
+163,5/15/2022,10:02 AM,10:37 PM,5.14,8.7,true,Vacation
+164,8/30/2022,11:32 AM,6:49 AM,18.4,3.98,false,Family Emergency
+165,4/6/2022,11:38 PM,12:28 PM,14.97,4.95,true,Personal Day
+166,8/14/2022,4:47 PM,5:31 AM,9.09,0.97,true,Vacation
+167,10/24/2022,7:52 PM,8:35 AM,10.81,5.0,true,Sick Leave
+168,12/2/2022,2:30 PM,11:29 PM,15.02,0.87,false,Personal Day
+169,2/10/2022,7:10 AM,7:56 PM,3.7,6.59,true,Family Emergency
+170,4/22/2022,6:58 AM,12:28 PM,20.15,3.17,false,Personal Day
+171,9/16/2022,8:50 AM,10:46 AM,2.0,2.15,false,Personal Day
+172,8/20/2022,7:28 PM,7:09 AM,5.3,4.35,false,Personal Day
+173,12/19/2022,7:36 PM,11:42 AM,20.75,6.97,true,Sick Leave
+174,9/16/2022,5:08 AM,1:45 PM,1.26,4.33,false,Vacation
+175,12/24/2022,5:43 PM,11:34 AM,10.39,7.51,false,Vacation
+176,6/2/2022,7:41 PM,7:00 AM,17.81,5.04,false,Personal Day
+177,11/20/2022,4:42 PM,10:12 PM,8.58,3.09,true,Sick Leave
+178,4/14/2022,8:28 PM,9:40 PM,6.18,4.39,true,Sick Leave
+179,1/7/2022,6:31 PM,1:08 PM,7.44,3.5,false,Sick Leave
+180,5/18/2022,6:57 PM,12:08 AM,20.4,7.14,true,Sick Leave
+181,4/20/2022,4:24 AM,9:11 AM,8.78,3.8,false,Vacation
+182,4/27/2022,12:09 AM,5:27 AM,14.0,1.98,true,Vacation
+183,2/24/2022,12:02 AM,6:45 AM,17.3,8.98,false,Sick Leave
+184,12/20/2022,2:05 PM,3:14 AM,21.61,9.39,false,Vacation
+185,2/3/2022,9:53 PM,10:40 PM,10.88,9.6,false,Family Emergency
+186,1/4/2022,5:50 PM,3:43 AM,12.16,5.63,true,Personal Day
+187,6/29/2022,3:06 AM,12:49 PM,16.58,4.09,false,Personal Day
+188,3/18/2022,11:40 AM,7:13 PM,23.84,4.76,false,Family Emergency
+189,11/18/2022,6:29 PM,3:35 AM,7.52,3.34,false,Personal Day
+190,5/21/2022,4:36 AM,2:10 PM,4.02,2.33,true,Vacation
+191,10/14/2022,2:47 AM,2:24 AM,23.26,8.91,false,Vacation
+192,5/29/2022,2:38 PM,12:58 PM,0.94,8.38,false,Vacation
+193,6/21/2022,5:40 AM,3:06 AM,17.74,9.03,false,Personal Day
+194,7/11/2022,11:51 AM,4:27 AM,2.14,8.49,false,Vacation
+195,10/26/2022,1:06 PM,3:27 AM,11.74,7.94,true,Personal Day
+196,6/5/2022,6:05 AM,3:34 AM,14.44,3.33,false,Vacation
+197,8/9/2022,4:41 AM,12:47 PM,11.11,8.62,true,Vacation
+198,6/4/2022,1:11 PM,7:11 AM,4.74,1.05,false,Family Emergency
+199,11/21/2022,4:13 AM,11:28 PM,11.88,8.02,true,Vacation
+200,3/25/2022,5:02 AM,6:06 AM,19.52,6.4,false,Family Emergency
+201,9/27/2022,9:03 PM,9:00 PM,4.8,4.9,true,Family Emergency
+202,1/21/2022,2:44 PM,1:17 PM,23.6,0.05,false,Vacation
+203,1/2/2022,1:05 PM,9:19 AM,14.82,0.7,false,Personal Day
+204,2/13/2022,4:55 PM,4:01 PM,21.01,7.45,false,Vacation
+205,1/19/2022,6:46 PM,3:55 AM,6.91,4.24,false,Personal Day
+206,5/26/2022,11:16 AM,6:09 AM,20.94,4.72,true,Sick Leave
+207,9/2/2022,4:04 PM,8:41 PM,22.07,2.01,false,Family Emergency
+208,2/15/2022,2:24 PM,1:46 PM,23.14,4.32,false,Vacation
+209,6/26/2022,5:51 AM,5:27 AM,12.56,8.12,false,Sick Leave
+210,6/3/2022,2:58 AM,12:42 AM,1.87,8.77,true,Vacation
+211,6/3/2022,5:22 AM,9:36 AM,20.25,6.74,true,Sick Leave
+212,9/20/2022,9:08 AM,2:29 PM,5.45,5.33,true,Vacation
+213,4/6/2022,12:12 AM,4:19 PM,18.68,8.69,true,Sick Leave
+214,8/28/2022,3:47 AM,8:11 PM,21.47,6.63,true,Personal Day
+215,6/25/2022,1:03 AM,9:19 AM,22.59,5.14,false,Vacation
+216,10/14/2022,6:45 PM,11:26 AM,10.89,7.88,false,Sick Leave
+217,10/18/2022,12:37 AM,10:43 PM,22.41,1.93,true,Sick Leave
+218,4/10/2022,4:26 AM,1:24 PM,19.36,6.87,false,Vacation
+219,3/10/2022,2:30 AM,11:39 AM,21.49,8.72,true,Personal Day
+220,4/20/2022,2:19 AM,4:13 PM,19.94,5.19,true,Sick Leave
+221,3/24/2022,3:57 PM,2:02 AM,14.6,5.15,true,Personal Day
+222,7/25/2022,2:35 PM,7:46 PM,18.17,7.78,true,Vacation
+223,12/30/2022,2:07 AM,2:55 AM,12.63,1.37,true,Sick Leave
+224,11/6/2022,4:15 PM,2:41 PM,19.82,3.9,false,Vacation
+225,6/10/2022,4:54 AM,1:18 AM,17.31,7.72,false,Sick Leave
+226,10/18/2022,10:23 PM,8:26 PM,20.46,5.55,true,Family Emergency
+227,2/3/2022,7:43 AM,5:14 PM,14.06,2.15,true,Personal Day
+228,1/21/2022,1:41 AM,12:27 AM,12.07,8.75,true,Sick Leave
+229,6/25/2022,1:08 PM,8:57 PM,13.21,2.03,true,Sick Leave
+230,4/4/2022,3:46 PM,2:19 PM,3.42,7.36,false,Personal Day
+231,8/25/2022,2:49 AM,10:17 PM,13.91,0.27,false,Personal Day
+232,9/7/2022,8:10 AM,3:49 PM,19.56,7.92,false,Personal Day
+233,7/3/2022,11:20 AM,5:01 AM,1.52,6.93,false,Vacation
+234,2/26/2022,1:56 AM,11:52 AM,20.19,4.1,true,Personal Day
+235,11/30/2022,11:25 AM,2:08 PM,10.74,0.62,true,Sick Leave
+236,4/11/2022,4:03 AM,6:06 PM,17.16,9.11,true,Sick Leave
+237,1/21/2022,12:10 AM,5:39 AM,21.25,2.91,true,Sick Leave
+238,6/6/2022,9:29 AM,7:14 PM,2.61,4.24,true,Family Emergency
+239,12/27/2022,7:55 PM,11:41 AM,5.98,8.33,true,Sick Leave
+240,4/5/2022,8:10 AM,7:32 PM,13.4,9.31,false,Sick Leave
+241,8/31/2022,4:57 AM,5:13 AM,14.1,6.59,true,Sick Leave
+242,1/3/2022,1:27 PM,12:00 AM,20.04,9.8,true,Sick Leave
+243,2/3/2022,7:29 PM,12:18 PM,14.04,1.94,false,Sick Leave
+244,10/6/2022,9:16 AM,4:32 AM,22.26,8.26,true,Family Emergency
+245,9/25/2022,9:01 AM,10:51 AM,3.83,6.66,true,Sick Leave
+246,10/23/2022,11:56 PM,5:13 AM,10.48,0.45,false,Vacation
+247,7/20/2022,4:23 PM,1:13 AM,3.85,1.74,true,Vacation
+248,3/11/2022,10:51 AM,3:35 AM,12.43,6.58,false,Vacation
+249,4/22/2022,10:32 AM,7:53 PM,19.92,8.18,true,Personal Day
+250,5/26/2022,10:03 PM,6:53 AM,5.77,6.72,true,Sick Leave
+251,7/26/2022,3:48 PM,7:16 AM,8.9,0.52,true,Vacation
+252,3/18/2022,8:14 PM,9:27 AM,10.07,4.16,true,Vacation
+253,2/14/2022,1:05 PM,1:20 AM,21.73,1.72,false,Personal Day
+254,6/29/2022,10:09 PM,9:03 PM,3.42,6.51,true,Vacation
+255,12/6/2022,3:01 AM,3:40 PM,9.84,2.4,true,Personal Day
+256,9/20/2022,8:37 AM,3:44 AM,6.2,9.17,true,Vacation
+257,2/19/2022,4:26 AM,4:02 AM,13.2,8.48,true,Sick Leave
+258,11/23/2022,3:59 PM,4:55 PM,9.51,3.89,false,Sick Leave
+259,1/11/2022,8:31 AM,10:15 AM,12.78,8.7,true,Sick Leave
+260,8/5/2022,1:25 PM,1:14 AM,3.68,8.14,true,Family Emergency
+261,4/10/2022,11:30 PM,4:29 PM,22.01,0.84,true,Vacation
+262,5/3/2022,11:13 PM,4:02 AM,22.32,5.26,false,Family Emergency
+263,3/10/2022,4:42 AM,4:08 PM,20.88,7.26,false,Family Emergency
+264,10/6/2022,4:31 PM,7:26 AM,21.07,0.26,false,Family Emergency
+265,7/28/2022,10:23 PM,12:23 PM,12.01,4.88,true,Sick Leave
+266,10/27/2022,3:27 AM,7:33 PM,2.17,7.54,true,Vacation
+267,8/13/2022,4:03 AM,10:10 PM,13.51,3.99,true,Sick Leave
+268,8/27/2022,11:05 PM,12:08 PM,19.35,9.12,true,Sick Leave
+269,12/13/2022,11:04 AM,1:03 PM,1.03,3.29,true,Personal Day
+270,3/2/2022,2:35 AM,8:50 AM,22.5,1.18,true,Family Emergency
+271,10/18/2022,3:09 PM,7:01 PM,4.96,3.01,true,Vacation
+272,1/4/2022,11:19 PM,5:25 PM,14.25,8.4,false,Sick Leave
+273,7/13/2022,2:42 PM,3:24 PM,16.69,6.05,false,Personal Day
+274,1/2/2022,1:32 AM,9:09 AM,3.69,4.47,false,Family Emergency
+275,7/11/2022,8:20 PM,2:45 AM,1.9,6.39,true,Family Emergency
+276,6/20/2022,9:33 AM,2:58 AM,22.64,0.85,false,Family Emergency
+277,11/14/2022,8:48 AM,5:45 AM,19.91,7.69,true,Sick Leave
+278,9/16/2022,1:36 PM,3:27 AM,20.25,7.07,false,Vacation
+279,10/26/2022,1:33 AM,2:59 PM,14.89,8.81,false,Personal Day
+280,8/24/2022,11:41 PM,5:40 PM,18.27,0.92,true,Sick Leave
+281,2/25/2022,1:11 PM,11:15 AM,21.51,5.51,false,Vacation
+282,8/4/2022,12:57 PM,11:36 PM,2.74,4.45,true,Family Emergency
+283,5/3/2022,2:07 PM,3:22 AM,20.56,9.12,false,Sick Leave
+284,3/14/2022,10:21 AM,10:51 PM,5.42,1.38,true,Sick Leave
+285,5/31/2022,12:15 AM,8:01 PM,16.31,7.82,false,Sick Leave
+286,4/22/2022,8:21 PM,12:38 AM,15.07,9.8,true,Family Emergency
+287,3/18/2022,9:27 PM,6:37 PM,4.94,4.94,true,Vacation
+288,6/30/2022,7:14 AM,11:58 AM,11.66,5.62,false,Family Emergency
+289,1/21/2022,11:53 AM,5:06 AM,10.97,4.4,true,Family Emergency
+290,7/7/2022,10:54 AM,11:32 AM,2.89,5.62,true,Sick Leave
+291,1/26/2022,10:20 AM,7:05 PM,17.36,4.13,true,Vacation
+292,8/21/2022,11:47 PM,8:41 PM,2.13,1.95,true,Family Emergency
+293,3/30/2022,10:49 AM,10:04 PM,18.14,8.82,true,Sick Leave
+294,2/11/2022,7:38 PM,4:13 PM,11.45,1.48,false,Personal Day
+295,5/2/2022,4:26 PM,8:07 PM,11.34,6.18,false,Personal Day
+296,10/18/2022,5:47 AM,7:55 PM,23.39,3.69,false,Sick Leave
+297,5/16/2022,6:40 PM,4:56 AM,11.97,7.59,false,Personal Day
+298,8/31/2022,4:28 PM,1:54 PM,16.67,6.08,true,Personal Day
+299,4/17/2022,9:41 PM,11:54 PM,2.47,9.04,true,Vacation
+300,9/28/2022,12:30 AM,9:40 AM,19.13,0.96,false,Vacation
+301,3/16/2022,5:13 AM,5:37 PM,23.11,4.33,true,Family Emergency
+302,2/6/2022,7:06 AM,2:54 PM,22.54,2.01,false,Sick Leave
+303,8/17/2022,11:14 PM,12:47 PM,17.71,9.75,true,Family Emergency
+304,10/10/2022,4:31 PM,11:27 AM,4.56,3.78,true,Personal Day
+305,2/25/2022,3:02 PM,4:49 PM,22.51,4.26,true,Sick Leave
+306,11/5/2022,4:39 AM,2:36 PM,3.4,2.17,false,Personal Day
+307,1/21/2022,9:01 AM,5:43 AM,13.86,7.04,true,Vacation
+308,10/12/2022,9:09 AM,3:01 AM,21.25,0.06,true,Personal Day
+309,3/9/2022,4:46 AM,11:49 PM,0.67,2.4,false,Sick Leave
+310,8/11/2022,10:27 PM,7:16 AM,0.05,3.51,true,Personal Day
+311,3/13/2022,4:25 PM,3:37 AM,17.09,9.61,true,Sick Leave
+312,4/1/2022,11:25 AM,3:28 AM,13.9,7.64,true,Family Emergency
+313,4/29/2022,10:53 PM,4:23 AM,18.1,0.2,true,Personal Day
+314,8/28/2022,12:17 AM,1:09 PM,6.07,5.95,false,Vacation
+315,1/22/2022,6:54 PM,8:07 PM,22.49,4.65,false,Sick Leave
+316,4/11/2022,11:08 PM,4:28 AM,16.87,2.28,true,Personal Day
+317,3/31/2022,2:49 AM,8:50 AM,18.06,0.21,false,Personal Day
+318,5/26/2022,9:10 AM,6:51 PM,1.55,6.81,false,Sick Leave
+319,7/9/2022,1:27 PM,10:21 AM,16.17,6.73,true,Family Emergency
+320,10/4/2022,6:23 PM,7:03 PM,22.4,7.16,false,Family Emergency
+321,12/9/2022,10:43 AM,9:00 PM,2.56,6.94,false,Family Emergency
+322,7/24/2022,10:38 PM,5:39 PM,22.47,8.55,true,Vacation
+323,3/7/2022,11:00 AM,3:02 AM,12.74,2.4,false,Vacation
+324,3/5/2022,10:22 PM,4:33 PM,16.95,4.29,true,Family Emergency
+325,1/2/2022,7:23 PM,11:26 AM,17.57,5.17,false,Vacation
+326,8/12/2022,6:20 PM,1:04 AM,21.03,1.01,false,Sick Leave
+327,6/24/2022,4:25 PM,8:12 AM,9.01,9.57,false,Sick Leave
+328,6/7/2022,11:36 AM,3:46 PM,3.85,4.32,true,Sick Leave
+329,2/7/2022,9:49 AM,8:42 AM,21.63,5.94,false,Vacation
+330,10/22/2022,6:32 AM,8:34 PM,17.35,6.3,true,Personal Day
+331,1/3/2022,6:24 AM,11:31 PM,16.39,4.21,false,Family Emergency
+332,6/13/2022,12:10 PM,1:05 PM,3.25,1.18,true,Vacation
+333,10/24/2022,8:55 AM,6:50 AM,8.12,9.11,true,Family Emergency
+334,12/11/2022,6:53 AM,12:35 PM,2.21,9.7,true,Sick Leave
+335,10/21/2022,11:32 AM,12:53 PM,16.93,0.42,true,Sick Leave
+336,2/14/2022,12:47 AM,3:38 PM,23.76,5.35,false,Vacation
+337,4/28/2022,9:27 AM,5:16 AM,22.28,2.23,true,Personal Day
+338,10/30/2022,8:23 AM,1:19 AM,20.25,3.47,true,Personal Day
+339,9/5/2022,9:20 PM,4:55 PM,21.1,7.53,true,Vacation
+340,1/13/2022,4:36 AM,9:40 AM,11.39,2.75,false,Sick Leave
+341,3/22/2022,5:01 AM,2:17 PM,23.94,7.82,true,Family Emergency
+342,10/25/2022,4:37 PM,4:07 PM,9.43,8.12,true,Family Emergency
+343,1/15/2022,8:53 AM,9:07 AM,3.45,3.46,false,Vacation
+344,10/16/2022,4:52 AM,1:53 PM,4.72,2.67,false,Sick Leave
+345,8/20/2022,1:05 PM,3:14 AM,18.68,0.09,true,Sick Leave
+346,8/4/2022,10:40 PM,7:32 PM,14.84,7.54,true,Vacation
+347,3/13/2022,3:32 AM,12:59 AM,23.13,2.81,false,Personal Day
+348,6/19/2022,8:06 AM,7:05 AM,13.15,3.8,false,Sick Leave
+349,11/25/2022,2:38 PM,5:51 AM,10.68,6.38,true,Vacation
+350,2/22/2022,6:29 PM,11:25 AM,8.46,1.91,true,Family Emergency
+351,10/20/2022,8:11 PM,12:42 PM,9.68,4.55,false,Vacation
+352,3/3/2022,7:45 PM,8:31 AM,22.02,3.58,true,Vacation
+353,6/30/2022,10:13 PM,1:13 AM,14.33,6.29,true,Family Emergency
+354,8/11/2022,1:27 AM,1:00 PM,12.19,2.07,true,Personal Day
+355,9/20/2022,9:58 PM,1:37 AM,12.28,9.67,false,Sick Leave
+356,2/9/2022,3:08 PM,3:13 AM,18.7,1.3,false,Personal Day
+357,12/3/2022,11:54 PM,8:36 AM,18.87,0.48,true,Family Emergency
+358,3/30/2022,6:16 PM,9:49 PM,8.24,0.27,true,Family Emergency
+359,4/26/2022,9:29 AM,5:56 PM,19.7,3.8,true,Personal Day
+360,11/1/2022,11:12 AM,2:14 AM,18.17,8.01,true,Vacation
+361,4/12/2022,5:18 PM,12:17 AM,18.21,9.73,false,Family Emergency
+362,1/12/2022,9:33 AM,12:39 AM,20.59,3.11,false,Vacation
+363,12/10/2022,2:03 AM,4:16 AM,20.75,7.87,false,Vacation
+364,4/13/2022,10:43 AM,5:08 AM,22.06,6.68,true,Family Emergency
+365,8/29/2022,6:15 PM,12:06 AM,21.01,6.85,false,Personal Day
+366,9/5/2022,10:32 PM,5:13 PM,22.63,3.61,true,Vacation
+367,1/27/2022,3:51 PM,11:52 AM,7.75,7.35,false,Personal Day
+368,2/18/2022,12:21 PM,4:33 AM,8.2,9.91,false,Personal Day
+369,2/3/2022,6:23 PM,3:41 PM,23.42,8.98,false,Sick Leave
+370,1/7/2022,10:46 PM,9:59 PM,0.72,2.66,false,Vacation
+371,5/26/2022,1:41 PM,3:38 AM,17.0,1.61,false,Sick Leave
+372,9/17/2022,7:02 AM,6:42 PM,21.72,9.5,false,Sick Leave
+373,11/4/2022,7:31 PM,2:08 AM,14.6,5.62,false,Family Emergency
+374,2/11/2022,1:58 PM,10:59 AM,22.06,3.69,false,Vacation
+375,8/10/2022,12:00 AM,8:36 PM,1.06,6.32,false,Sick Leave
+376,11/3/2022,7:16 PM,7:08 PM,23.31,3.93,true,Vacation
+377,4/13/2022,7:40 PM,7:21 PM,13.3,5.06,true,Sick Leave
+378,3/23/2022,12:28 AM,12:37 AM,8.05,4.28,false,Personal Day
+379,11/20/2022,3:16 PM,8:03 PM,6.08,9.59,false,Family Emergency
+380,11/21/2022,2:34 PM,4:46 AM,13.01,4.49,true,Sick Leave
+381,6/28/2022,10:13 AM,9:33 AM,12.92,9.29,true,Vacation
+382,9/5/2022,1:09 PM,10:37 PM,6.17,1.79,true,Personal Day
+383,10/14/2022,8:21 PM,3:42 AM,5.56,0.81,false,Family Emergency
+384,9/11/2022,5:31 AM,3:12 PM,11.9,3.55,true,Family Emergency
+385,1/29/2022,7:55 PM,9:07 AM,0.79,1.24,false,Vacation
+386,10/6/2022,5:53 AM,8:41 PM,16.94,4.27,false,Family Emergency
+387,7/28/2022,1:21 PM,2:15 AM,0.05,0.4,true,Vacation
+388,4/2/2022,6:42 AM,2:19 AM,10.96,8.86,false,Personal Day
+389,9/6/2022,5:54 PM,9:42 PM,20.74,6.65,true,Vacation
+390,10/21/2022,3:48 PM,5:59 AM,5.69,1.29,true,Sick Leave
+391,7/11/2022,2:25 AM,2:23 AM,6.89,8.66,true,Sick Leave
+392,8/24/2022,3:06 AM,6:10 PM,8.73,3.32,false,Family Emergency
+393,2/27/2022,9:41 AM,3:09 PM,20.97,8.35,false,Family Emergency
+394,7/31/2022,9:28 PM,12:24 AM,17.7,7.64,true,Personal Day
+395,3/11/2022,5:54 PM,2:16 AM,12.85,9.74,false,Family Emergency
+396,4/28/2022,4:29 AM,4:43 AM,17.94,5.23,true,Vacation
+397,8/10/2022,11:05 PM,6:35 PM,14.54,0.78,false,Personal Day
+398,11/8/2022,11:03 AM,7:13 PM,11.15,7.44,false,Vacation
+399,6/14/2022,10:33 AM,10:13 AM,14.52,8.14,false,Personal Day
+400,9/1/2022,2:53 AM,1:50 AM,13.43,8.52,false,Family Emergency
+401,11/26/2022,11:47 AM,10:58 PM,7.45,2.72,false,Sick Leave
+402,11/26/2022,5:30 AM,3:30 AM,19.46,9.38,false,Vacation
+403,6/23/2022,6:08 PM,4:08 PM,17.29,4.02,false,Personal Day
+404,9/10/2022,10:38 AM,4:36 AM,21.39,3.48,false,Personal Day
+405,12/23/2022,6:35 PM,4:28 AM,10.2,7.55,false,Sick Leave
+406,7/1/2022,3:12 PM,9:58 AM,14.08,6.26,false,Family Emergency
+407,4/13/2022,5:37 PM,4:26 PM,18.77,1.96,true,Vacation
+408,12/12/2022,7:08 AM,2:42 AM,18.53,0.71,true,Sick Leave
+409,7/29/2022,6:25 PM,10:25 PM,0.71,6.87,true,Sick Leave
+410,5/5/2022,7:30 AM,12:23 PM,15.86,6.38,true,Family Emergency
+411,10/16/2022,7:51 PM,11:41 AM,16.19,4.55,false,Personal Day
+412,7/17/2022,1:43 AM,6:18 AM,21.83,4.38,false,Vacation
+413,8/22/2022,6:15 AM,2:56 AM,23.82,1.61,true,Vacation
+414,1/18/2022,8:12 PM,7:32 AM,11.9,1.0,true,Family Emergency
+415,6/22/2022,9:30 PM,9:55 PM,13.11,7.1,false,Family Emergency
+416,6/21/2022,5:30 AM,7:18 AM,8.74,9.3,true,Family Emergency
+417,10/29/2022,2:23 PM,10:07 PM,21.38,1.37,false,Personal Day
+418,1/18/2022,5:54 AM,7:24 AM,8.99,5.95,false,Sick Leave
+419,6/24/2022,8:25 AM,5:19 PM,18.78,3.11,true,Personal Day
+420,9/27/2022,7:10 PM,4:39 AM,7.22,1.94,false,Family Emergency
+421,3/16/2022,9:02 AM,1:53 AM,16.46,0.35,true,Family Emergency
+422,3/18/2022,1:25 AM,4:41 AM,7.93,2.94,true,Vacation
+423,6/20/2022,1:53 PM,7:00 PM,19.37,8.71,true,Sick Leave
+424,7/18/2022,11:28 AM,2:19 PM,0.02,7.11,false,Sick Leave
+425,9/11/2022,3:29 AM,8:38 AM,11.26,0.98,false,Personal Day
+426,2/15/2022,5:54 AM,6:49 PM,3.52,9.8,true,Family Emergency
+427,10/28/2022,12:00 PM,1:33 AM,13.25,5.26,true,Sick Leave
+428,12/18/2022,11:11 PM,6:32 PM,12.88,6.9,false,Family Emergency
+429,10/29/2022,8:26 AM,1:31 AM,7.6,5.18,false,Family Emergency
+430,9/22/2022,8:46 PM,3:31 PM,21.23,6.97,false,Vacation
+431,5/7/2022,4:11 AM,5:20 AM,13.38,8.76,false,Sick Leave
+432,8/7/2022,1:18 PM,3:05 AM,8.53,2.14,false,Vacation
+433,3/19/2022,5:13 PM,3:21 PM,11.8,9.0,true,Family Emergency
+434,6/9/2022,10:16 PM,11:31 PM,19.02,2.75,false,Sick Leave
+435,6/24/2022,9:15 AM,8:41 AM,2.71,5.12,true,Family Emergency
+436,7/5/2022,5:28 PM,11:33 AM,10.24,2.79,false,Sick Leave
+437,9/9/2022,7:48 PM,6:57 PM,12.18,2.58,false,Family Emergency
+438,4/14/2022,6:27 AM,1:15 AM,15.92,2.73,false,Family Emergency
+439,12/16/2022,11:30 PM,3:29 AM,3.98,9.46,false,Family Emergency
+440,10/22/2022,5:38 PM,2:08 PM,1.35,7.13,false,Family Emergency
+441,12/27/2022,5:53 AM,2:55 AM,16.76,0.45,false,Vacation
+442,9/15/2022,1:09 AM,11:25 PM,20.19,6.25,true,Family Emergency
+443,4/1/2022,9:06 PM,1:03 PM,4.64,1.16,false,Sick Leave
+444,6/29/2022,11:42 AM,12:25 PM,10.55,3.65,false,Sick Leave
+445,6/19/2022,4:32 PM,8:01 AM,10.88,2.56,false,Family Emergency
+446,9/17/2022,12:43 AM,4:39 AM,0.64,3.81,false,Family Emergency
+447,8/21/2022,8:33 PM,7:57 PM,11.54,6.16,true,Sick Leave
+448,6/12/2022,5:46 AM,1:35 AM,3.05,8.62,false,Sick Leave
+449,11/28/2022,12:26 PM,2:05 AM,13.84,2.5,false,Vacation
+450,6/22/2022,6:39 AM,3:06 PM,3.33,5.25,true,Vacation
+451,6/26/2022,7:46 AM,8:07 PM,22.33,5.16,true,Sick Leave
+452,9/10/2022,2:38 AM,7:01 PM,11.92,0.86,true,Vacation
+453,8/13/2022,1:24 PM,8:13 AM,23.81,9.71,false,Vacation
+454,3/15/2022,1:02 PM,4:06 AM,12.4,6.94,true,Family Emergency
+455,11/8/2022,4:22 AM,10:54 AM,0.27,6.51,false,Family Emergency
+456,1/7/2022,9:16 AM,9:07 PM,0.91,6.65,true,Vacation
+457,11/14/2022,3:45 PM,11:34 PM,0.96,6.02,false,Personal Day
+458,12/23/2022,8:15 AM,9:06 PM,7.67,5.91,true,Personal Day
+459,7/29/2022,10:11 PM,12:16 PM,0.54,6.21,false,Vacation
+460,12/7/2022,10:27 AM,8:22 AM,8.94,5.36,false,Vacation
+461,11/2/2022,3:31 AM,8:08 PM,16.25,2.03,false,Family Emergency
+462,1/1/2022,12:52 AM,8:49 PM,4.86,5.11,true,Family Emergency
+463,4/16/2022,9:39 PM,11:16 AM,13.3,0.82,true,Vacation
+464,1/20/2022,10:57 AM,5:43 PM,21.45,0.26,false,Sick Leave
+465,6/8/2022,5:01 AM,5:23 PM,5.88,1.09,true,Family Emergency
+466,7/4/2022,10:53 AM,5:46 PM,3.62,1.63,true,Family Emergency
+467,12/3/2022,11:17 PM,5:56 AM,14.87,4.44,false,Personal Day
+468,6/21/2022,11:36 AM,10:15 PM,4.01,1.58,true,Personal Day
+469,2/19/2022,5:19 PM,7:11 AM,16.25,1.45,true,Sick Leave
+470,10/21/2022,5:22 PM,2:21 AM,1.91,8.43,true,Personal Day
+471,5/17/2022,12:06 PM,11:37 AM,3.02,4.46,false,Family Emergency
+472,4/5/2022,8:44 AM,11:47 AM,18.06,9.94,true,Family Emergency
+473,1/3/2022,12:01 PM,6:39 PM,19.77,3.9,false,Sick Leave
+474,7/5/2022,3:49 AM,7:25 PM,6.54,6.55,false,Vacation
+475,12/25/2022,10:27 PM,7:08 AM,19.06,6.63,true,Vacation
+476,2/12/2022,4:08 PM,8:55 AM,18.57,9.37,false,Personal Day
+477,11/28/2022,9:59 PM,2:34 AM,11.41,9.63,true,Family Emergency
+478,11/28/2022,10:12 PM,1:52 AM,7.41,5.35,true,Vacation
+479,7/4/2022,2:03 PM,6:03 AM,2.57,9.57,true,Vacation
+480,2/23/2022,12:19 PM,9:10 PM,4.82,3.63,false,Family Emergency
+481,3/14/2022,6:33 AM,6:33 AM,9.2,7.06,false,Personal Day
+482,3/29/2022,1:42 PM,2:39 PM,0.29,8.76,true,Personal Day
+483,4/23/2022,7:53 AM,6:46 AM,18.01,9.9,true,Vacation
+484,4/4/2022,2:30 PM,5:32 PM,14.53,9.92,false,Vacation
+485,1/20/2022,5:15 AM,7:04 PM,1.16,7.98,true,Sick Leave
+486,3/10/2022,10:55 PM,8:56 PM,19.15,6.62,false,Personal Day
+487,7/10/2022,1:21 AM,1:51 AM,8.74,4.21,true,Vacation
+488,8/24/2022,10:44 AM,4:52 PM,14.2,9.41,true,Vacation
+489,3/9/2022,3:36 AM,12:54 AM,19.09,0.16,true,Sick Leave
+490,3/17/2022,7:33 AM,9:05 AM,7.21,6.27,false,Vacation
+491,5/2/2022,4:26 PM,2:27 AM,7.47,5.5,true,Family Emergency
+492,1/26/2022,6:05 AM,7:09 AM,18.79,6.46,false,Personal Day
+493,11/7/2022,2:39 AM,9:30 AM,18.62,4.82,true,Sick Leave
+494,3/23/2022,2:41 AM,7:57 PM,15.92,9.06,true,Family Emergency
+495,12/14/2022,7:19 AM,5:05 PM,12.89,7.0,true,Family Emergency
+496,11/21/2022,5:32 AM,5:20 AM,23.17,6.72,false,Vacation
+497,4/1/2022,8:18 PM,8:25 PM,1.78,8.52,true,Personal Day
+498,5/19/2022,12:51 PM,7:37 PM,9.98,5.0,false,Personal Day
+499,4/11/2022,4:08 PM,6:15 AM,4.24,3.1,false,Vacation
+500,9/19/2022,7:23 PM,12:30 PM,12.47,6.16,false,Vacation
+501,3/5/2022,6:08 PM,7:42 AM,11.25,7.15,true,Sick Leave
+502,1/5/2022,1:49 PM,8:03 AM,12.87,0.61,false,Sick Leave
+503,9/3/2022,1:13 PM,8:13 AM,9.73,2.35,true,Personal Day
+504,3/17/2022,8:13 PM,1:23 PM,15.76,2.77,false,Vacation
+505,4/11/2022,12:13 AM,6:41 PM,6.09,5.76,true,Personal Day
+506,7/25/2022,4:27 PM,4:29 PM,3.74,0.24,false,Sick Leave
+507,10/17/2022,11:12 PM,4:55 AM,15.88,5.82,true,Personal Day
+508,9/13/2022,7:51 AM,4:25 PM,20.36,1.67,false,Personal Day
+509,3/25/2022,9:48 PM,7:29 AM,15.77,3.92,false,Vacation
+510,5/31/2022,2:33 AM,10:43 AM,23.81,8.58,true,Sick Leave
+511,1/23/2022,8:25 PM,10:45 PM,11.54,3.46,false,Family Emergency
+512,12/23/2022,5:37 AM,12:25 AM,4.93,8.86,false,Sick Leave
+513,8/8/2022,8:16 PM,11:08 AM,12.19,1.11,false,Personal Day
+514,6/8/2022,8:16 AM,1:51 PM,19.75,6.21,true,Family Emergency
+515,6/14/2022,10:31 PM,8:49 AM,1.05,1.26,false,Personal Day
+516,1/14/2022,2:20 PM,12:30 AM,10.91,5.71,true,Vacation
+517,8/23/2022,6:23 PM,11:38 AM,8.45,3.75,true,Vacation
+518,1/22/2022,2:24 PM,10:56 PM,20.81,8.32,true,Sick Leave
+519,8/19/2022,2:00 AM,1:22 PM,4.48,3.49,true,Personal Day
+520,6/10/2022,1:36 AM,2:20 AM,15.36,2.41,false,Sick Leave
+521,7/3/2022,12:29 PM,1:33 PM,2.4,0.56,true,Vacation
+522,3/7/2022,1:22 PM,7:05 AM,4.89,3.13,true,Sick Leave
+523,9/2/2022,10:24 AM,1:21 PM,12.45,6.7,true,Sick Leave
+524,11/6/2022,9:37 AM,4:11 PM,17.71,6.23,true,Sick Leave
+525,2/14/2022,2:59 AM,4:32 AM,6.71,3.3,true,Vacation
+526,4/4/2022,4:21 PM,3:21 AM,22.25,8.29,true,Vacation
+527,12/22/2022,4:29 AM,2:02 PM,18.92,8.12,false,Vacation
+528,8/15/2022,1:25 AM,2:03 AM,18.66,5.93,true,Personal Day
+529,12/18/2022,2:19 PM,12:54 PM,23.06,2.52,true,Family Emergency
+530,9/23/2022,6:17 PM,10:35 PM,9.75,1.26,false,Personal Day
+531,5/28/2022,1:35 PM,3:53 PM,4.0,2.79,true,Vacation
+532,8/16/2022,2:09 PM,5:59 AM,4.44,0.48,false,Vacation
+533,8/10/2022,9:46 PM,3:36 PM,12.76,2.91,true,Vacation
+534,2/28/2022,7:11 PM,7:28 PM,10.21,0.01,false,Vacation
+535,8/28/2022,7:38 AM,8:59 AM,17.28,2.91,true,Vacation
+536,3/8/2022,6:45 AM,5:12 AM,7.77,5.51,true,Vacation
+537,6/20/2022,12:50 AM,12:21 PM,13.07,7.52,true,Personal Day
+538,11/6/2022,9:49 PM,10:28 AM,8.85,9.93,false,Sick Leave
+539,11/17/2022,5:35 PM,7:18 AM,21.97,7.42,true,Personal Day
+540,5/5/2022,2:48 AM,10:19 AM,19.35,8.01,false,Sick Leave
+541,5/17/2022,7:26 AM,7:25 PM,17.48,9.86,false,Family Emergency
+542,12/14/2022,4:39 AM,5:57 PM,12.91,9.57,true,Personal Day
+543,1/8/2022,5:33 PM,2:51 AM,9.74,4.99,false,Family Emergency
+544,5/24/2022,7:00 AM,3:21 AM,23.87,5.82,true,Sick Leave
+545,8/29/2022,2:28 AM,7:15 PM,1.99,4.48,true,Vacation
+546,8/26/2022,8:30 AM,3:58 AM,12.96,5.28,false,Personal Day
+547,8/10/2022,6:56 AM,10:22 AM,5.46,8.44,true,Sick Leave
+548,9/8/2022,11:16 PM,5:42 PM,8.97,3.77,false,Personal Day
+549,12/15/2022,8:50 AM,7:41 AM,20.59,2.58,false,Vacation
+550,12/24/2022,8:50 PM,8:07 AM,16.12,0.33,false,Family Emergency
+551,12/27/2022,1:01 AM,7:47 PM,15.29,4.2,true,Sick Leave
+552,7/31/2022,2:27 AM,10:55 PM,8.89,2.1,false,Sick Leave
+553,10/16/2022,7:36 PM,12:19 PM,5.07,9.14,true,Personal Day
+554,1/2/2022,4:50 AM,11:44 AM,21.34,2.68,false,Personal Day
+555,6/13/2022,10:06 PM,6:50 AM,5.0,0.46,false,Family Emergency
+556,3/3/2022,1:46 AM,8:42 PM,10.44,4.42,true,Family Emergency
+557,8/19/2022,7:00 AM,11:21 PM,11.45,8.74,false,Family Emergency
+558,9/24/2022,3:21 PM,4:10 AM,21.98,1.91,false,Sick Leave
+559,3/14/2022,2:37 AM,7:56 AM,10.97,9.36,true,Personal Day
+560,3/9/2022,8:59 AM,1:30 PM,5.51,0.44,true,Personal Day
+561,8/28/2022,1:28 AM,12:43 AM,12.14,1.41,true,Sick Leave
+562,1/19/2022,1:50 AM,6:43 PM,20.47,9.23,true,Sick Leave
+563,1/17/2022,11:12 PM,12:48 AM,6.59,8.76,true,Family Emergency
+564,8/7/2022,12:51 PM,6:07 PM,14.58,5.2,true,Vacation
+565,12/27/2022,8:54 PM,9:31 AM,12.17,7.91,true,Vacation
+566,8/30/2022,6:48 PM,3:55 AM,5.64,5.58,true,Sick Leave
+567,9/22/2022,8:18 PM,5:28 AM,9.82,0.74,true,Personal Day
+568,9/9/2022,9:07 AM,6:57 AM,15.01,0.82,true,Vacation
+569,4/23/2022,4:10 AM,9:58 AM,15.55,2.75,false,Family Emergency
+570,5/24/2022,1:20 PM,2:19 PM,23.31,6.29,true,Sick Leave
+571,3/19/2022,2:28 AM,6:35 PM,22.6,4.65,true,Vacation
+572,11/18/2022,5:27 AM,4:16 PM,6.27,8.35,true,Vacation
+573,1/6/2022,8:45 AM,11:22 AM,15.3,1.46,false,Sick Leave
+574,10/2/2022,7:57 PM,9:21 PM,6.97,8.47,false,Personal Day
+575,10/10/2022,10:06 AM,12:13 AM,5.94,4.31,false,Vacation
+576,8/6/2022,10:06 AM,9:16 AM,1.41,6.72,true,Family Emergency
+577,10/13/2022,7:38 AM,3:57 PM,20.55,2.8,false,Sick Leave
+578,3/3/2022,3:08 PM,6:26 PM,1.83,2.09,true,Vacation
+579,4/26/2022,5:55 AM,3:30 PM,21.94,9.81,false,Vacation
+580,11/18/2022,7:57 PM,12:26 PM,4.92,2.49,false,Vacation
+581,12/2/2022,11:54 PM,2:59 AM,20.76,4.09,true,Family Emergency
+582,6/20/2022,3:25 AM,4:52 AM,9.04,5.03,false,Sick Leave
+583,3/10/2022,3:54 AM,10:00 AM,13.78,0.17,true,Sick Leave
+584,5/22/2022,9:59 AM,4:16 AM,9.95,0.64,true,Family Emergency
+585,3/2/2022,11:16 AM,2:23 PM,8.41,1.81,false,Vacation
+586,5/20/2022,6:05 PM,3:37 PM,3.07,7.12,false,Vacation
+587,12/17/2022,8:12 PM,11:15 PM,18.87,4.42,true,Personal Day
+588,9/18/2022,2:38 AM,1:23 AM,5.1,4.78,false,Sick Leave
+589,10/5/2022,10:03 AM,10:50 AM,4.94,5.3,false,Sick Leave
+590,6/4/2022,1:53 AM,7:55 PM,21.0,0.69,true,Vacation
+591,1/3/2022,7:42 PM,2:23 AM,0.56,8.26,false,Sick Leave
+592,4/15/2022,6:26 PM,12:49 AM,20.79,2.96,true,Family Emergency
+593,11/19/2022,10:45 PM,8:43 PM,6.79,3.06,true,Sick Leave
+594,2/13/2022,5:29 AM,10:35 PM,10.82,3.76,false,Family Emergency
+595,4/6/2022,10:49 PM,6:36 PM,13.65,3.65,true,Vacation
+596,8/2/2022,12:58 PM,1:28 AM,22.57,0.41,false,Family Emergency
+597,6/21/2022,4:45 AM,11:01 AM,19.71,7.34,true,Personal Day
+598,2/13/2022,3:10 AM,1:24 AM,17.83,3.37,true,Sick Leave
+599,9/7/2022,1:57 AM,12:47 AM,10.36,4.32,true,Personal Day
+600,4/18/2022,1:39 PM,3:34 AM,8.7,4.33,false,Sick Leave
+601,7/21/2022,2:19 PM,8:12 PM,9.16,6.57,true,Vacation
+602,11/24/2022,4:22 AM,6:42 PM,21.99,3.79,false,Sick Leave
+603,8/19/2022,6:38 PM,12:33 AM,6.8,8.81,true,Personal Day
+604,9/23/2022,5:32 PM,12:43 PM,20.88,1.77,false,Family Emergency
+605,7/24/2022,1:28 PM,8:11 PM,8.19,0.84,true,Sick Leave
+606,4/5/2022,4:15 PM,9:25 PM,23.24,8.48,true,Personal Day
+607,9/8/2022,11:24 AM,7:58 AM,10.67,3.37,true,Personal Day
+608,2/16/2022,7:43 AM,8:36 PM,8.58,9.23,true,Sick Leave
+609,8/17/2022,9:54 AM,12:41 AM,10.88,9.0,true,Sick Leave
+610,2/7/2022,1:39 PM,11:39 AM,4.72,3.9,true,Sick Leave
+611,11/13/2022,9:52 AM,2:02 AM,8.05,6.31,false,Family Emergency
+612,12/5/2022,6:55 PM,9:46 AM,23.24,8.01,false,Vacation
+613,7/30/2022,1:45 AM,8:24 PM,15.36,1.7,false,Personal Day
+614,6/17/2022,2:09 PM,3:41 PM,16.31,4.61,false,Personal Day
+615,9/21/2022,9:17 PM,3:47 AM,16.05,6.88,true,Vacation
+616,11/28/2022,10:40 AM,9:47 PM,14.12,0.51,false,Family Emergency
+617,10/25/2022,8:18 AM,10:45 PM,2.5,8.8,false,Personal Day
+618,8/30/2022,6:00 AM,11:28 PM,2.62,3.63,false,Personal Day
+619,8/4/2022,8:32 AM,8:16 AM,9.43,9.74,false,Family Emergency
+620,6/1/2022,6:02 AM,1:38 AM,7.43,5.85,false,Vacation
+621,1/4/2022,7:22 PM,3:25 AM,11.86,8.46,false,Personal Day
+622,12/2/2022,7:58 AM,12:18 PM,16.51,8.75,true,Personal Day
+623,2/7/2022,8:53 PM,4:48 PM,6.71,5.06,true,Family Emergency
+624,1/26/2022,9:00 PM,11:02 PM,2.94,1.54,false,Sick Leave
+625,4/26/2022,11:29 AM,9:18 PM,17.02,7.95,true,Vacation
+626,9/3/2022,8:15 PM,6:47 PM,4.56,2.97,false,Personal Day
+627,5/3/2022,5:24 PM,10:03 PM,22.57,8.42,true,Family Emergency
+628,9/5/2022,3:51 AM,4:30 AM,15.64,8.94,true,Vacation
+629,1/31/2022,1:40 AM,4:23 AM,1.16,3.77,false,Personal Day
+630,7/6/2022,2:39 PM,5:34 PM,11.54,9.45,false,Family Emergency
+631,4/29/2022,3:54 PM,12:14 AM,6.09,2.0,false,Family Emergency
+632,4/9/2022,6:13 AM,1:53 AM,1.21,4.68,true,Family Emergency
+633,1/11/2022,11:11 PM,8:50 AM,2.74,2.56,false,Personal Day
+634,6/30/2022,6:12 AM,9:22 PM,19.78,0.82,false,Vacation
+635,3/2/2022,10:45 AM,8:27 PM,12.83,7.6,false,Vacation
+636,2/16/2022,1:52 AM,7:55 PM,1.29,7.54,true,Personal Day
+637,7/26/2022,4:34 AM,1:32 PM,14.58,6.35,true,Personal Day
+638,10/13/2022,8:32 PM,3:37 AM,9.2,1.96,false,Family Emergency
+639,2/28/2022,9:05 PM,9:27 PM,18.49,2.94,true,Family Emergency
+640,10/18/2022,5:28 PM,5:38 AM,11.04,7.25,true,Vacation
+641,10/16/2022,3:26 PM,10:01 PM,17.25,8.69,false,Sick Leave
+642,12/5/2022,6:41 AM,11:20 PM,4.13,2.57,false,Vacation
+643,1/26/2022,10:58 AM,6:53 PM,15.3,4.22,false,Sick Leave
+644,4/25/2022,4:30 PM,12:31 PM,1.41,2.92,false,Personal Day
+645,2/28/2022,4:38 AM,1:12 PM,11.48,0.2,false,Family Emergency
+646,1/26/2022,8:07 PM,2:05 PM,20.32,0.84,true,Vacation
+647,4/1/2022,3:05 AM,6:49 AM,11.07,5.75,true,Personal Day
+648,4/26/2022,2:30 AM,11:02 PM,7.2,3.79,true,Family Emergency
+649,5/31/2022,12:58 PM,1:36 PM,1.26,0.35,false,Sick Leave
+650,1/16/2022,4:06 PM,7:44 PM,10.59,0.84,false,Personal Day
+651,1/13/2022,5:02 AM,5:28 AM,10.77,7.47,false,Sick Leave
+652,2/24/2022,1:23 AM,11:54 AM,6.31,7.23,true,Sick Leave
+653,9/22/2022,12:46 PM,8:34 PM,21.17,0.56,true,Personal Day
+654,1/21/2022,8:25 AM,10:51 PM,15.03,1.14,false,Vacation
+655,12/19/2022,6:27 PM,1:56 PM,19.57,6.0,false,Vacation
+656,3/13/2022,11:59 AM,11:10 AM,9.76,8.14,true,Personal Day
+657,9/4/2022,6:53 AM,8:46 PM,14.43,0.04,true,Vacation
+658,12/10/2022,8:43 AM,4:33 AM,9.24,4.74,true,Vacation
+659,12/16/2022,2:04 AM,12:18 AM,22.79,9.15,false,Sick Leave
+660,1/7/2022,10:14 PM,12:26 PM,3.38,2.22,true,Vacation
+661,2/12/2022,6:17 AM,6:11 PM,19.81,6.97,false,Sick Leave
+662,11/14/2022,11:38 AM,6:00 AM,7.78,3.7,true,Family Emergency
+663,2/23/2022,7:25 AM,9:46 AM,21.16,8.97,false,Family Emergency
+664,6/9/2022,5:49 AM,9:49 PM,16.78,5.49,true,Vacation
+665,7/5/2022,12:51 AM,8:44 AM,1.4,4.48,true,Vacation
+666,12/23/2022,6:52 PM,5:32 PM,0.78,5.68,false,Personal Day
+667,12/26/2022,3:25 PM,10:41 PM,19.52,4.57,false,Family Emergency
+668,9/6/2022,9:52 PM,7:50 AM,10.17,9.22,true,Sick Leave
+669,1/29/2022,2:45 PM,2:17 PM,14.24,3.23,false,Personal Day
+670,4/16/2022,7:29 PM,4:34 AM,15.83,0.77,false,Vacation
+671,1/3/2022,4:40 PM,1:44 AM,9.9,8.97,false,Family Emergency
+672,9/24/2022,11:19 AM,10:58 PM,18.38,2.17,false,Family Emergency
+673,12/23/2022,5:41 PM,3:59 PM,16.89,9.39,true,Sick Leave
+674,6/6/2022,5:00 PM,2:39 PM,15.72,2.13,true,Family Emergency
+675,9/20/2022,7:34 PM,11:10 AM,19.85,6.51,false,Sick Leave
+676,4/17/2022,7:07 AM,2:56 AM,1.4,8.08,true,Family Emergency
+677,8/26/2022,7:05 PM,6:01 AM,9.1,5.18,false,Personal Day
+678,12/30/2022,6:24 PM,4:55 PM,8.1,1.73,false,Personal Day
+679,11/24/2022,9:14 AM,8:29 PM,12.36,3.68,false,Family Emergency
+680,7/16/2022,5:55 AM,3:21 AM,7.65,8.43,true,Vacation
+681,2/2/2022,11:32 AM,5:26 PM,21.25,1.73,true,Sick Leave
+682,7/24/2022,10:45 PM,1:56 AM,7.83,8.5,false,Personal Day
+683,1/7/2022,2:48 AM,9:26 AM,4.96,0.65,false,Sick Leave
+684,6/18/2022,11:36 AM,5:17 AM,20.78,1.89,true,Personal Day
+685,11/3/2022,6:00 AM,12:47 AM,20.87,6.81,true,Personal Day
+686,9/21/2022,5:13 AM,3:15 PM,5.76,8.02,false,Family Emergency
+687,11/24/2022,12:35 PM,8:00 AM,19.09,4.27,false,Family Emergency
+688,10/19/2022,10:10 PM,3:15 AM,7.48,5.89,true,Family Emergency
+689,7/16/2022,9:13 AM,3:52 AM,2.36,1.77,false,Sick Leave
+690,7/1/2022,12:46 PM,6:50 PM,16.37,9.1,false,Vacation
+691,7/17/2022,6:56 AM,8:10 PM,16.25,9.4,false,Vacation
+692,8/20/2022,7:31 PM,10:25 AM,4.75,1.97,false,Family Emergency
+693,12/27/2022,7:37 PM,3:01 PM,14.42,0.83,true,Family Emergency
+694,7/23/2022,3:24 AM,6:35 PM,14.58,0.45,true,Personal Day
+695,12/6/2022,4:37 PM,5:30 PM,10.17,7.35,true,Sick Leave
+696,10/21/2022,7:19 AM,4:10 AM,17.41,7.4,false,Family Emergency
+697,4/28/2022,6:14 AM,6:54 PM,14.69,4.98,false,Personal Day
+698,2/16/2022,3:44 AM,7:15 AM,13.76,1.96,false,Family Emergency
+699,7/9/2022,12:45 PM,6:37 AM,23.82,3.39,true,Vacation
+700,2/11/2022,5:31 AM,4:11 AM,5.01,8.63,false,Personal Day
+701,5/19/2022,12:31 AM,2:15 PM,19.69,0.9,false,Personal Day
+702,8/27/2022,1:42 PM,10:55 AM,22.97,0.16,false,Family Emergency
+703,8/4/2022,5:09 AM,5:02 AM,13.32,5.53,false,Vacation
+704,1/29/2022,9:35 PM,12:27 AM,20.7,0.2,true,Sick Leave
+705,10/15/2022,3:01 AM,8:33 AM,17.6,3.44,false,Sick Leave
+706,5/15/2022,2:53 PM,11:09 AM,6.31,0.28,false,Vacation
+707,10/6/2022,9:30 AM,9:26 AM,8.14,5.12,false,Vacation
+708,3/8/2022,9:15 PM,12:06 AM,4.57,1.53,false,Vacation
+709,3/1/2022,6:28 PM,5:22 AM,8.96,9.17,false,Family Emergency
+710,4/20/2022,5:00 PM,11:59 AM,12.75,0.89,true,Sick Leave
+711,12/14/2022,9:11 AM,9:28 AM,3.45,9.04,true,Vacation
+712,3/28/2022,4:58 AM,3:03 AM,6.66,8.05,false,Sick Leave
+713,1/6/2022,11:53 PM,12:43 AM,15.42,8.32,true,Personal Day
+714,5/13/2022,9:02 PM,5:10 AM,20.19,7.35,true,Sick Leave
+715,9/17/2022,12:49 PM,9:13 AM,1.41,8.72,true,Vacation
+716,11/2/2022,12:02 AM,7:11 PM,4.61,5.15,false,Sick Leave
+717,6/21/2022,1:20 AM,2:26 AM,21.2,7.53,false,Family Emergency
+718,2/28/2022,7:23 PM,1:01 AM,9.65,4.2,false,Personal Day
+719,8/31/2022,6:14 PM,6:30 AM,7.5,1.17,true,Sick Leave
+720,1/14/2022,10:37 AM,12:35 AM,16.85,6.12,false,Vacation
+721,7/26/2022,1:11 AM,12:33 AM,18.25,1.21,false,Sick Leave
+722,2/18/2022,7:49 AM,6:43 PM,0.15,5.36,true,Family Emergency
+723,2/26/2022,11:34 PM,11:53 AM,20.69,8.54,false,Family Emergency
+724,1/24/2022,11:46 PM,12:04 AM,0.04,3.21,true,Vacation
+725,12/30/2022,8:33 PM,7:56 PM,22.62,6.95,true,Vacation
+726,4/28/2022,3:19 AM,4:29 PM,13.24,3.21,false,Personal Day
+727,3/19/2022,7:42 PM,11:30 PM,14.58,8.39,true,Vacation
+728,12/9/2022,1:29 AM,1:40 AM,23.42,4.34,true,Vacation
+729,8/27/2022,5:10 AM,6:58 PM,20.87,8.65,true,Personal Day
+730,1/18/2022,2:44 PM,9:38 AM,10.32,5.89,true,Family Emergency
+731,9/30/2022,8:45 PM,4:03 PM,4.94,9.19,true,Vacation
+732,5/10/2022,6:17 PM,11:43 PM,21.49,5.25,false,Vacation
+733,1/21/2022,1:43 PM,4:01 PM,7.76,2.27,true,Personal Day
+734,7/16/2022,1:02 AM,12:09 PM,18.02,2.13,false,Vacation
+735,9/26/2022,5:34 AM,6:17 PM,8.03,7.74,true,Family Emergency
+736,6/12/2022,8:09 AM,5:08 AM,0.47,5.04,true,Family Emergency
+737,2/19/2022,2:37 AM,6:41 PM,3.38,5.54,true,Vacation
+738,10/6/2022,7:15 PM,3:30 PM,10.57,0.95,false,Sick Leave
+739,1/14/2022,6:27 AM,6:00 PM,8.07,7.06,true,Sick Leave
+740,3/28/2022,11:48 AM,7:03 AM,22.54,8.3,true,Personal Day
+741,4/9/2022,11:57 AM,4:50 AM,3.19,7.91,true,Sick Leave
+742,12/15/2022,4:51 PM,8:09 PM,18.45,2.44,false,Personal Day
+743,11/21/2022,9:02 PM,11:54 AM,7.99,1.75,true,Sick Leave
+744,9/15/2022,6:39 PM,2:46 PM,15.13,6.44,false,Vacation
+745,6/4/2022,5:46 PM,2:19 AM,23.6,3.0,false,Vacation
+746,11/25/2022,10:11 PM,1:08 AM,4.94,3.68,true,Vacation
+747,6/27/2022,5:25 PM,7:33 PM,10.56,8.19,true,Personal Day
+748,10/17/2022,3:46 AM,11:20 PM,3.62,4.86,true,Family Emergency
+749,5/17/2022,2:37 PM,3:07 PM,1.72,8.7,false,Family Emergency
+750,7/15/2022,8:12 AM,5:17 AM,4.26,9.51,true,Personal Day
+751,4/11/2022,1:39 AM,8:57 AM,14.39,8.32,true,Sick Leave
+752,10/8/2022,3:12 PM,9:28 PM,17.71,4.02,true,Vacation
+753,11/3/2022,4:38 AM,2:04 AM,5.03,1.95,false,Family Emergency
+754,5/3/2022,6:30 PM,11:31 PM,18.03,8.65,false,Vacation
+755,12/5/2022,9:02 AM,10:58 AM,18.35,9.88,false,Personal Day
+756,12/13/2022,4:06 PM,1:48 PM,13.53,7.47,false,Family Emergency
+757,3/29/2022,3:04 PM,10:25 AM,19.88,5.09,true,Personal Day
+758,9/26/2022,3:35 AM,1:52 PM,18.12,3.13,false,Personal Day
+759,11/21/2022,3:57 PM,4:04 AM,22.56,3.31,false,Sick Leave
+760,4/30/2022,12:52 AM,3:05 AM,14.73,4.69,false,Sick Leave
+761,11/25/2022,11:55 PM,5:55 PM,20.11,4.51,true,Family Emergency
+762,6/7/2022,11:36 PM,11:06 AM,8.82,2.27,false,Family Emergency
+763,10/6/2022,1:21 PM,10:21 AM,13.62,1.53,true,Vacation
+764,9/3/2022,2:12 PM,8:33 PM,8.67,8.65,true,Family Emergency
+765,11/28/2022,1:55 PM,9:25 PM,5.23,5.68,true,Personal Day
+766,12/8/2022,5:05 AM,10:20 AM,6.6,1.93,true,Sick Leave
+767,12/6/2022,8:11 AM,8:08 AM,8.35,6.67,true,Family Emergency
+768,11/7/2022,2:35 PM,7:37 PM,7.56,5.63,false,Personal Day
+769,10/18/2022,8:37 AM,9:24 PM,23.91,6.93,false,Family Emergency
+770,5/30/2022,9:27 AM,7:31 PM,6.45,9.2,false,Sick Leave
+771,10/4/2022,12:41 AM,10:49 PM,15.31,9.38,true,Vacation
+772,11/13/2022,8:38 AM,3:07 PM,14.78,2.15,true,Vacation
+773,3/16/2022,7:57 PM,7:54 AM,8.71,3.59,false,Family Emergency
+774,11/21/2022,10:19 PM,3:21 PM,4.34,6.04,false,Personal Day
+775,4/27/2022,1:45 AM,6:35 PM,13.42,4.69,true,Vacation
+776,9/1/2022,12:58 AM,11:12 PM,19.13,6.46,false,Vacation
+777,8/24/2022,9:02 PM,8:17 PM,16.58,3.69,true,Vacation
+778,2/12/2022,6:40 PM,6:50 PM,19.12,5.85,true,Family Emergency
+779,2/24/2022,5:37 AM,8:20 AM,12.17,4.3,true,Personal Day
+780,3/10/2022,12:33 PM,4:32 PM,21.74,5.78,true,Sick Leave
+781,11/21/2022,12:26 AM,5:59 AM,17.39,5.57,true,Sick Leave
+782,10/25/2022,7:11 PM,9:39 PM,16.11,4.26,true,Vacation
+783,6/23/2022,9:43 PM,8:58 PM,2.22,6.03,true,Personal Day
+784,4/4/2022,5:38 AM,5:28 PM,21.77,8.9,true,Personal Day
+785,3/4/2022,8:53 PM,6:38 AM,21.05,1.67,false,Sick Leave
+786,8/10/2022,4:24 PM,7:21 AM,0.05,0.21,false,Sick Leave
+787,12/25/2022,3:01 AM,1:53 PM,19.08,0.3,false,Family Emergency
+788,7/30/2022,2:33 PM,2:24 PM,17.33,4.21,false,Vacation
+789,12/23/2022,7:44 PM,1:11 AM,5.91,2.73,true,Personal Day
+790,11/16/2022,12:26 PM,4:10 PM,5.5,6.9,false,Sick Leave
+791,1/12/2022,5:32 PM,11:45 AM,5.18,8.76,true,Vacation
+792,11/1/2022,10:16 AM,8:00 PM,14.8,2.14,false,Sick Leave
+793,3/10/2022,6:28 PM,2:37 PM,1.26,2.12,false,Family Emergency
+794,9/12/2022,10:14 AM,2:14 AM,15.07,3.25,true,Personal Day
+795,1/5/2022,4:22 AM,2:48 PM,12.24,3.85,true,Vacation
+796,10/11/2022,7:37 PM,6:56 AM,2.21,7.16,false,Vacation
+797,7/6/2022,2:45 AM,11:01 PM,9.87,3.12,true,Sick Leave
+798,11/27/2022,2:55 AM,4:46 AM,2.6,7.45,false,Vacation
+799,4/14/2022,1:03 PM,4:32 AM,16.6,6.71,false,Vacation
+800,4/23/2022,2:14 AM,10:25 AM,4.6,0.66,false,Personal Day
+801,10/20/2022,12:29 AM,12:18 AM,7.59,8.02,true,Personal Day
+802,9/10/2022,6:24 AM,5:38 AM,23.59,6.51,true,Sick Leave
+803,11/13/2022,12:53 AM,9:32 PM,15.08,9.49,false,Personal Day
+804,1/5/2022,5:56 AM,9:11 AM,16.59,3.59,true,Vacation
+805,7/30/2022,9:54 PM,7:20 AM,23.91,4.91,true,Sick Leave
+806,6/24/2022,9:38 AM,8:32 AM,9.59,3.92,true,Sick Leave
+807,5/25/2022,1:58 PM,5:29 AM,1.52,5.87,true,Vacation
+808,9/14/2022,1:36 PM,6:10 AM,15.26,7.68,true,Personal Day
+809,2/10/2022,11:29 AM,11:21 PM,14.65,1.67,false,Family Emergency
+810,12/25/2022,12:53 AM,3:36 AM,1.2,9.54,true,Sick Leave
+811,3/26/2022,9:57 PM,3:07 PM,21.07,5.87,true,Personal Day
+812,11/12/2022,12:28 PM,8:16 PM,16.33,5.35,false,Personal Day
+813,12/23/2022,2:26 PM,6:36 PM,19.61,5.84,false,Vacation
+814,4/13/2022,4:49 PM,2:36 PM,21.38,7.73,true,Family Emergency
+815,2/5/2022,5:24 AM,5:07 AM,0.61,6.63,false,Personal Day
+816,10/21/2022,1:24 AM,8:18 PM,0.13,4.81,false,Sick Leave
+817,4/9/2022,4:19 AM,3:18 PM,11.66,4.38,false,Family Emergency
+818,1/4/2022,12:30 PM,11:36 AM,21.12,6.28,false,Sick Leave
+819,12/14/2022,5:49 AM,1:57 PM,14.16,5.71,false,Family Emergency
+820,6/25/2022,3:52 PM,6:41 AM,11.86,0.85,false,Vacation
+821,10/10/2022,4:36 PM,3:32 AM,15.77,6.59,true,Sick Leave
+822,11/20/2022,2:52 AM,2:13 PM,7.09,5.04,false,Personal Day
+823,3/26/2022,9:14 PM,10:57 PM,1.01,4.07,true,Personal Day
+824,7/3/2022,1:13 PM,9:37 PM,10.23,4.69,false,Vacation
+825,8/3/2022,3:39 AM,9:53 AM,2.16,7.91,true,Family Emergency
+826,7/8/2022,9:36 AM,4:16 PM,21.05,0.67,true,Vacation
+827,8/24/2022,9:04 PM,7:26 AM,4.9,1.81,true,Family Emergency
+828,6/24/2022,11:15 PM,5:47 AM,10.07,2.69,true,Sick Leave
+829,1/16/2022,2:36 AM,11:36 AM,1.44,1.92,false,Personal Day
+830,4/24/2022,4:13 PM,8:21 PM,19.69,4.52,false,Sick Leave
+831,6/17/2022,6:10 PM,4:46 AM,17.44,9.02,true,Personal Day
+832,7/17/2022,5:09 AM,7:03 PM,1.07,5.39,true,Personal Day
+833,7/1/2022,1:09 PM,5:29 PM,5.96,0.75,false,Sick Leave
+834,6/28/2022,2:59 AM,8:52 PM,15.53,1.42,true,Vacation
+835,1/11/2022,7:52 AM,4:21 PM,5.39,1.82,false,Vacation
+836,5/4/2022,4:01 AM,4:54 AM,19.68,1.9,false,Vacation
+837,7/12/2022,1:41 AM,4:55 PM,23.23,6.54,true,Sick Leave
+838,2/8/2022,10:40 AM,12:37 PM,4.5,7.29,false,Personal Day
+839,11/30/2022,10:54 PM,2:57 AM,7.28,9.45,false,Personal Day
+840,3/21/2022,2:13 AM,9:46 AM,23.3,4.89,false,Family Emergency
+841,10/19/2022,7:44 AM,6:20 PM,23.31,4.24,false,Sick Leave
+842,9/13/2022,8:22 AM,10:56 AM,3.55,3.39,true,Vacation
+843,12/22/2022,6:38 PM,7:44 PM,10.7,0.23,true,Vacation
+844,5/4/2022,3:47 PM,7:55 PM,20.3,9.19,false,Personal Day
+845,2/8/2022,5:16 PM,11:08 PM,7.95,1.51,false,Personal Day
+846,3/16/2022,7:16 AM,7:44 AM,19.85,4.55,true,Personal Day
+847,5/31/2022,11:37 AM,1:24 PM,7.85,7.13,false,Personal Day
+848,10/16/2022,9:52 AM,10:14 PM,15.52,2.53,false,Sick Leave
+849,10/31/2022,1:19 PM,7:01 AM,15.54,9.67,true,Vacation
+850,11/3/2022,11:32 AM,12:28 AM,10.72,3.6,false,Personal Day
+851,3/14/2022,2:18 AM,7:55 PM,20.57,0.56,false,Personal Day
+852,8/26/2022,2:47 AM,1:07 PM,2.89,5.94,true,Vacation
+853,4/7/2022,1:14 AM,2:29 PM,15.52,1.73,false,Family Emergency
+854,4/25/2022,7:46 PM,8:47 AM,20.13,6.78,true,Vacation
+855,9/27/2022,12:43 PM,9:02 PM,0.53,5.25,true,Vacation
+856,5/23/2022,3:34 AM,2:02 AM,16.93,7.29,false,Vacation
+857,3/31/2022,5:44 PM,8:24 AM,19.24,4.89,false,Vacation
+858,8/1/2022,7:40 PM,7:26 PM,4.62,4.3,true,Family Emergency
+859,5/23/2022,11:23 AM,7:02 PM,5.17,2.64,true,Family Emergency
+860,6/9/2022,7:27 PM,5:05 AM,21.06,2.18,true,Vacation
+861,8/7/2022,6:00 AM,11:41 PM,6.16,7.04,false,Family Emergency
+862,12/26/2022,11:57 AM,6:15 AM,12.0,9.44,true,Personal Day
+863,3/20/2022,8:50 PM,5:52 PM,18.13,6.07,true,Vacation
+864,5/9/2022,1:57 PM,5:46 AM,19.0,4.49,false,Vacation
+865,8/7/2022,1:12 AM,8:43 PM,0.38,1.74,true,Personal Day
+866,1/25/2022,8:26 PM,11:20 AM,6.84,1.28,true,Personal Day
+867,11/29/2022,9:54 PM,6:26 PM,6.85,7.43,false,Family Emergency
+868,8/6/2022,8:54 PM,2:03 PM,1.75,0.19,false,Family Emergency
+869,8/23/2022,10:26 PM,4:22 PM,7.23,2.58,false,Vacation
+870,9/12/2022,11:05 PM,10:43 AM,16.67,9.77,true,Personal Day
+871,2/8/2022,1:44 AM,12:05 AM,6.07,0.56,true,Sick Leave
+872,7/13/2022,9:13 PM,4:11 AM,17.33,1.06,false,Vacation
+873,12/12/2022,1:45 PM,4:01 AM,1.85,0.55,true,Family Emergency
+874,3/8/2022,8:16 AM,5:41 AM,11.49,6.88,false,Personal Day
+875,1/15/2022,10:09 AM,1:27 PM,9.25,7.63,true,Family Emergency
+876,10/15/2022,10:10 AM,4:06 AM,10.01,1.27,true,Family Emergency
+877,7/26/2022,6:05 PM,7:23 AM,5.44,2.09,true,Family Emergency
+878,5/3/2022,12:36 AM,4:36 AM,15.46,6.23,false,Family Emergency
+879,11/17/2022,11:26 PM,4:52 AM,22.12,3.85,false,Family Emergency
+880,7/15/2022,9:16 PM,2:07 PM,12.14,7.75,true,Sick Leave
+881,11/30/2022,1:39 PM,8:39 PM,15.55,4.58,true,Vacation
+882,12/11/2022,11:41 AM,9:39 AM,3.5,8.12,false,Family Emergency
+883,6/7/2022,9:17 PM,10:04 AM,3.23,6.88,true,Sick Leave
+884,5/27/2022,3:16 PM,6:29 AM,19.57,1.59,false,Sick Leave
+885,12/21/2022,4:40 AM,10:47 AM,10.12,9.37,false,Sick Leave
+886,9/24/2022,12:37 PM,2:35 AM,9.34,6.15,true,Vacation
+887,7/26/2022,1:40 AM,1:15 PM,12.1,0.46,false,Personal Day
+888,10/12/2022,2:44 PM,10:56 PM,5.96,5.67,false,Sick Leave
+889,2/23/2022,12:17 PM,2:40 AM,4.84,1.18,true,Family Emergency
+890,9/5/2022,2:40 AM,9:58 AM,3.04,8.33,false,Personal Day
+891,1/9/2022,12:39 PM,12:46 PM,11.77,4.11,true,Family Emergency
+892,9/1/2022,11:25 AM,4:21 PM,16.36,8.97,true,Personal Day
+893,8/7/2022,4:20 AM,7:44 PM,1.05,5.16,false,Personal Day
+894,5/10/2022,2:13 PM,1:44 AM,6.33,7.5,true,Vacation
+895,3/2/2022,11:57 PM,5:22 AM,22.37,7.49,false,Family Emergency
+896,2/16/2022,9:02 PM,10:13 AM,18.06,3.98,true,Personal Day
+897,3/7/2022,10:56 PM,7:02 PM,8.53,1.27,true,Personal Day
+898,6/19/2022,2:49 AM,2:43 AM,2.22,3.09,true,Sick Leave
+899,8/22/2022,11:08 PM,6:13 PM,20.4,6.65,false,Family Emergency
+900,2/1/2022,3:56 PM,12:23 PM,0.29,4.48,true,Vacation
+901,5/10/2022,8:23 PM,6:44 AM,13.53,1.56,false,Vacation
+902,7/31/2022,11:33 PM,6:09 AM,5.82,3.65,false,Sick Leave
+903,6/9/2022,2:21 AM,9:20 PM,20.39,5.38,true,Personal Day
+904,3/29/2022,12:59 AM,11:13 AM,23.08,0.02,false,Family Emergency
+905,5/11/2022,2:38 PM,5:05 AM,15.55,4.7,true,Family Emergency
+906,12/2/2022,3:55 PM,10:58 AM,17.64,9.54,true,Vacation
+907,9/21/2022,6:50 AM,2:28 AM,21.89,7.38,true,Vacation
+908,3/6/2022,5:33 PM,7:16 PM,8.28,9.46,false,Family Emergency
+909,7/3/2022,2:52 PM,8:37 AM,1.67,1.38,false,Vacation
+910,8/30/2022,1:48 PM,2:44 AM,13.63,4.36,true,Personal Day
+911,4/14/2022,5:40 AM,10:38 AM,22.63,0.27,true,Sick Leave
+912,2/24/2022,1:58 AM,10:33 AM,13.05,4.0,false,Vacation
+913,1/28/2022,5:47 PM,4:30 AM,21.63,1.93,false,Family Emergency
+914,12/18/2022,9:21 PM,4:12 AM,15.54,8.52,true,Vacation
+915,10/19/2022,2:59 PM,5:46 PM,20.24,9.75,true,Personal Day
+916,1/2/2022,1:44 AM,12:14 PM,18.81,3.72,true,Personal Day
+917,7/4/2022,11:23 PM,1:18 PM,8.57,7.48,true,Personal Day
+918,11/15/2022,7:45 PM,3:45 AM,23.75,7.53,false,Sick Leave
+919,2/4/2022,4:33 AM,8:27 AM,8.21,0.76,false,Sick Leave
+920,5/17/2022,11:10 AM,9:04 AM,2.24,1.06,true,Sick Leave
+921,3/17/2022,11:02 PM,12:18 AM,18.15,2.56,false,Sick Leave
+922,3/12/2022,6:51 AM,4:27 PM,5.98,2.94,false,Vacation
+923,5/25/2022,7:20 AM,3:40 AM,6.56,3.4,true,Vacation
+924,5/2/2022,2:30 PM,10:14 AM,22.9,5.66,true,Vacation
+925,6/10/2022,5:10 PM,12:39 PM,11.35,2.86,false,Vacation
+926,3/14/2022,3:55 AM,1:57 PM,14.36,8.71,true,Family Emergency
+927,1/13/2022,1:49 AM,12:06 PM,9.44,6.64,true,Personal Day
+928,5/30/2022,10:42 PM,7:22 AM,7.65,4.29,true,Family Emergency
+929,4/21/2022,10:29 PM,2:20 PM,14.02,0.67,false,Personal Day
+930,5/26/2022,10:43 AM,8:02 AM,4.81,9.83,true,Family Emergency
+931,9/26/2022,11:25 PM,8:21 AM,18.89,3.74,true,Vacation
+932,10/7/2022,5:59 PM,9:26 PM,19.67,2.76,false,Personal Day
+933,12/16/2022,1:22 AM,3:26 AM,14.33,3.61,true,Family Emergency
+934,8/22/2022,4:02 PM,2:06 PM,15.28,1.11,false,Personal Day
+935,7/20/2022,3:45 AM,11:42 AM,15.55,6.02,true,Family Emergency
+936,1/7/2022,5:20 PM,7:22 PM,13.1,1.8,true,Family Emergency
+937,7/19/2022,7:07 PM,8:58 AM,17.25,7.89,true,Family Emergency
+938,6/1/2022,9:10 PM,2:36 AM,23.32,7.02,false,Family Emergency
+939,11/22/2022,11:17 PM,7:17 AM,1.56,9.32,true,Family Emergency
+940,1/13/2022,5:23 PM,9:37 PM,0.57,6.6,false,Personal Day
+941,11/5/2022,2:46 PM,1:08 AM,4.64,2.09,true,Sick Leave
+942,8/30/2022,8:17 PM,12:27 AM,21.34,7.01,false,Vacation
+943,6/24/2022,9:41 PM,1:34 AM,19.99,8.77,false,Family Emergency
+944,6/18/2022,2:58 PM,12:00 AM,0.91,4.89,false,Personal Day
+945,11/28/2022,12:03 PM,6:16 PM,2.52,0.19,false,Family Emergency
+946,9/6/2022,7:59 PM,6:39 PM,23.09,7.73,false,Family Emergency
+947,8/1/2022,8:36 AM,10:32 PM,5.52,1.96,true,Vacation
+948,2/15/2022,11:28 PM,11:56 PM,18.99,9.16,true,Sick Leave
+949,2/6/2022,12:00 PM,3:56 AM,14.48,1.32,true,Personal Day
+950,4/29/2022,2:29 AM,6:38 PM,19.49,2.73,true,Personal Day
+951,2/16/2022,10:46 AM,1:06 AM,6.11,5.06,false,Sick Leave
+952,10/27/2022,5:49 PM,1:57 PM,10.46,4.56,false,Vacation
+953,9/21/2022,6:12 AM,11:11 AM,0.42,2.39,false,Sick Leave
+954,9/11/2022,11:06 PM,8:11 PM,8.62,5.08,false,Personal Day
+955,5/8/2022,8:33 AM,9:18 PM,20.17,9.92,true,Personal Day
+956,6/13/2022,4:44 PM,3:11 AM,3.46,0.55,false,Personal Day
+957,1/13/2022,10:09 PM,4:32 AM,15.92,3.8,true,Family Emergency
+958,8/4/2022,12:43 AM,11:12 AM,13.88,4.47,false,Family Emergency
+959,4/26/2022,8:05 PM,10:27 PM,6.4,4.84,false,Vacation
+960,7/1/2022,6:46 AM,9:06 PM,17.93,7.27,true,Family Emergency
+961,8/17/2022,1:06 PM,10:57 PM,7.11,9.65,true,Family Emergency
+962,4/17/2022,6:44 PM,12:36 PM,18.11,7.78,true,Sick Leave
+963,12/15/2022,1:28 PM,1:39 AM,2.94,7.22,false,Family Emergency
+964,7/4/2022,9:12 AM,10:17 AM,7.73,5.05,true,Personal Day
+965,3/19/2022,9:06 AM,8:18 PM,10.97,2.65,true,Personal Day
+966,2/1/2022,2:54 AM,8:42 AM,21.02,9.19,true,Sick Leave
+967,12/27/2022,8:25 PM,12:52 AM,9.47,3.45,false,Personal Day
+968,12/14/2022,7:55 AM,3:48 AM,7.63,0.9,true,Personal Day
+969,1/16/2022,6:17 PM,5:59 AM,2.11,7.83,false,Personal Day
+970,1/22/2022,6:27 AM,1:07 PM,5.68,9.46,false,Sick Leave
+971,6/1/2022,11:26 AM,11:16 PM,7.65,4.51,true,Family Emergency
+972,10/1/2022,9:37 AM,3:11 AM,4.02,3.64,false,Family Emergency
+973,10/3/2022,4:40 AM,3:46 AM,0.78,2.83,false,Sick Leave
+974,6/2/2022,1:25 AM,1:05 PM,21.39,6.96,false,Vacation
+975,8/10/2022,12:40 AM,8:26 AM,20.62,8.43,true,Sick Leave
+976,12/23/2022,4:55 PM,12:58 AM,2.81,5.4,false,Sick Leave
+977,3/19/2022,4:05 AM,10:13 PM,20.88,5.47,true,Personal Day
+978,2/22/2022,12:31 PM,12:14 PM,14.24,2.91,true,Personal Day
+979,1/20/2022,7:03 PM,7:22 PM,7.25,6.68,true,Personal Day
+980,6/3/2022,11:32 PM,1:15 PM,18.78,1.03,true,Personal Day
+981,3/6/2022,9:44 PM,7:42 AM,6.41,6.8,true,Vacation
+982,6/2/2022,5:26 PM,6:07 AM,4.29,1.22,true,Sick Leave
+983,12/14/2022,8:37 AM,5:16 AM,1.41,2.45,true,Personal Day
+984,12/29/2022,6:59 PM,10:19 AM,5.95,1.58,true,Sick Leave
+985,10/18/2022,4:17 AM,7:45 AM,1.4,0.22,true,Personal Day
+986,4/15/2022,12:34 AM,4:03 PM,10.13,7.38,false,Family Emergency
+987,1/28/2022,11:59 AM,9:10 AM,6.0,4.18,true,Sick Leave
+988,1/27/2022,3:10 AM,8:39 AM,9.72,4.83,false,Family Emergency
+989,4/3/2022,5:17 PM,7:06 AM,7.66,2.32,true,Vacation
+990,9/27/2022,7:08 AM,2:40 PM,12.43,5.1,true,Sick Leave
+991,7/29/2022,2:34 AM,5:41 AM,13.63,5.11,false,Vacation
+992,7/29/2022,12:45 AM,8:59 AM,13.95,0.57,false,Vacation
+993,4/30/2022,2:59 PM,6:42 PM,20.29,7.36,true,Sick Leave
+994,9/11/2022,2:36 AM,4:42 PM,8.47,6.71,false,Sick Leave
+995,11/15/2022,8:40 AM,10:19 PM,23.83,1.87,true,Personal Day
+996,3/30/2022,4:04 AM,9:33 PM,8.81,5.24,false,Family Emergency
+997,4/6/2022,6:19 PM,1:19 PM,1.64,0.16,true,Vacation
+998,4/13/2022,9:30 AM,3:22 PM,21.49,8.35,true,Sick Leave
+999,7/6/2022,12:58 AM,10:14 AM,9.59,7.16,true,Sick Leave
+1000,8/20/2022,12:38 PM,1:49 PM,9.52,6.49,true,Sick Leave
